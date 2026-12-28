@@ -7,7 +7,7 @@
 
 Hey 👋🏻,
 
-I am a Full Stack Software Engineer at Simba Group
+I am a Full Stack Software Engineer at [ShareCARD](https://www.sharecardapp.com)
 . I am interested in, write about and develop (open source) software solutions
 using JavaScript, TypeScript, ReactJS , NodeJS, Firebase, PHP and Laravel.
 
